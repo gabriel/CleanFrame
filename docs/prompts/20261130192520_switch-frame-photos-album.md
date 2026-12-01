@@ -11,3 +11,5 @@
 > Can we generate a fun border based on the photo colors... show me an example of how this might look
 
 > Can you make more punk rock or psychedlic
+
+> ok not that... use gradients instead... like the photo is glowing
