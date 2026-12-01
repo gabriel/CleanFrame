@@ -5,3 +5,5 @@
 > I approved Photos access
 
 > Can we improve how the photos fit on the screen.. what options do we have for that?
+
+> Can we use AI to fill the blank space?
