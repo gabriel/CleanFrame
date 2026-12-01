@@ -9,3 +9,5 @@
 > Can we use AI to fill the blank space?
 
 > Can we generate a fun border based on the photo colors... show me an example of how this might look
+
+> Can you make more punk rock or psychedlic
