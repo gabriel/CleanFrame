@@ -1,16 +1,9 @@
-# Frame scheduling and photo glow
+# Frame Art Mode photo rotation
 
-`frame_quiet_hours.yaml` is a Home Assistant package example for the SamsungTV
-Smart and Art Mode integration. It fully powers off an active TV before 15:00
-in Home Assistant's configured time zone, at midnight, after startup, on wakes,
-and on a five-minute recovery check. At 15:00 a separate automation uses the Art
-Mode switch to wake the Frame from standby and waits for Art Mode to register as
-on. The startup of Art Mode may take a minute. Use the integration's real
-power-off action for quiet hours.
-
-Add `condition: time` with `after: '15:00:00'` to existing CleanFrame startup and
-album rotation automations, including before any delayed or retried device
-writes, so they cannot race shutdown. Preserve the existing automation IDs.
+Use the Frame's sleep and motion detection to manage Art Mode. In Home
+Assistant, run album rotation only while the integration's Art Mode switch is
+on. Check the switch again immediately before uploading or selecting artwork
+so a rotation stops if the Frame goes to sleep mid-run.
 
 `frame_album_rotation.py` uses Pillow inside Home Assistant Core. Set
 `FRAME_ALBUM_ROOT` in each shell command to the existing album directory. Keep
